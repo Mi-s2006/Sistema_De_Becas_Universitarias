@@ -21,7 +21,7 @@ namespace Sistema_De_Becas_Universitarias
 
             if (nota >= 17 && nivel == "bajo")
             {
-                Console.WriteLine("\nUsted recibe una beca completa.");
+                Console.WriteLine("\nFelicitaciones, usted recibe una beca completa.");
             }
             else if (nota >= 15 && nivel == "medio")
             {
