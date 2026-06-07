@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\VLADI\\Documents\\Fundamentos de Programaci\u00F3n\\Sistema_De_Becas_Universitarias\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0D96C58-21E3-45BD-B0FD-ABDB2C41A652}|Sistema_De_Becas_Universitarias.csproj|c:\\users\\vladi\\documents\\fundamentos de programaci\u00F3n\\sistema_de_becas_universitarias\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0D96C58-21E3-45BD-B0FD-ABDB2C41A652}|Sistema_De_Becas_Universitarias.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\VLADI\\Documents\\Fundamentos de Programaci\u00F3n\\Sistema_De_Becas_Universitarias\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\VLADI\\Documents\\Fundamentos de Programaci\u00F3n\\Sistema_De_Becas_Universitarias\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T21:32:44.759Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
